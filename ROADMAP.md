@@ -54,8 +54,8 @@
 - More sudoku techniques after v1.10: ALS, forcing chains
 
 ## Done
+- ✓ v1.7.1 – Calcudoku: / for division; cage label inside its note field
 - ✓ v1.7 – Language option: interface in English, German, Dutch; no browser auto-translate
 - ✓ v1.6 – Play fixes: candidates come back, Futoshiki gap taps, pad highlight, no lingering focus
-- ✓ v1.5 – General refactoring round (shared pad code, styles and solvers split)
 
 Older: see CHANGELOG.md

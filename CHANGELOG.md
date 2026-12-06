@@ -3,6 +3,11 @@
 Release notes, newest first: per version, very briefly, what changed. Maintained by Claude.
 Resolved notes, answered questions and replaced files go to ARCHIVE.md, not here.
 
+## v1.7.1 (2026-12-06)
+- Calcudoku: division is shown as / (the ÷ sign could look like a +).
+- Calcudoku notes: the cage's label sits inside its note field, at the start of the first
+  line, so the lines below it have the whole width.
+
 ## v1.7 (2026-11-23)
 - Language option (Options › Language): English, German or Dutch, or the same as your device
   (the default). The whole interface is translated; technique explanations and hint texts

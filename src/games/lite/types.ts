@@ -48,7 +48,7 @@ export interface LiteGame<P extends LitePuzzle> {
   hintToPlacement: boolean;
   /**
    * Notes per region (Calcudoku: per cage), for working things out: the region of a cell, its
-   * name ("12× cage at r1c1"), and regions that get no notes (a given cell).
+   * label shown inside its field ("12×"), and regions that get no notes (a given cell).
    */
   notes?: { regionOf(p: P, cell: number): number; name(p: P, k: number): string; skip(p: P, k: number): boolean };
   /** False: no candidates and no ring (Star Battle); the pad and keys only place values. */

@@ -66,7 +66,7 @@ export const CALCUDOKU: LiteGame<CalcPuzzle> = {
   codeHint: "K6-…",
   rules: `
     <p>Every row and column holds the digits <b>1 to n</b> once each (1 to 6 on a 6×6 board).</p>
-    <p>The thick lines make cages. The label in a cage's corner gives a target and an operation: the digits in it add up to the target (+), multiply to it (×), or, in a cage of two cells, differ by it (−) or divide to it (÷), in either order. A cage of one cell is given.</p>
+    <p>The thick lines make cages. The label in a cage's corner gives a target and an operation: the digits in it add up to the target (+), multiply to it (×), or, in a cage of two cells, differ by it (−) or divide to it (/), in either order. A cage of one cell is given.</p>
     <p>A digit may appear twice in a cage, as long as not in the same row or column. A cage label turns grey when its cage is full and right, red when it is full and wrong.</p>`,
   make: (n, level, rnd) => makeCalc(n, level as CalcLevel, rnd),
   levelOf: (p) => rateCalc(p)?.level ?? "Unrated",
@@ -114,11 +114,7 @@ export const CALCUDOKU: LiteGame<CalcPuzzle> = {
   hintToPlacement: true,
   notes: {
     regionOf: (p, i) => p.cageOf[i],
-    name: (p, k) => {
-      const c = p.cages[k];
-      const first = Math.min(...c.cells);
-      return `${c.target}${c.op} at r${Math.floor(first / p.n) + 1}c${(first % p.n) + 1}`;
-    },
+    name: (p, k) => `${p.cages[k].target}${p.cages[k].op}`,
     skip: (p, k) => p.cages[k].cells.length === 1,
   },
 };

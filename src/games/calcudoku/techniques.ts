@@ -15,14 +15,14 @@ export const CALC_TECHNIQUES: LiteTechnique[] = [
     candidates: true,
     idea: "A digit that has only one place left in a row or column.",
     why: "The line needs that digit somewhere; if the other cells are full or can't take it (their cage doesn't allow it), the one cell left must hold it.",
-    spot: "Pick a digit missing from a line and check, cage by cage, which cells can still take it. Big digits often have few places: a 6 can't go in a 2÷ cage on a 6×6 unless the other cell is 3.",
+    spot: "Pick a digit missing from a line and check, cage by cage, which cells can still take it. Big digits often have few places: a 6 can't go in a 2/ cage on a 6×6 unless the other cell is 3.",
   },
   {
     name: "Cage Options",
     candidates: true,
     idea: "List every way to fill a cage: digits still possible in its cells, meeting the target, no digit twice in a row or column. A digit no way uses in a cell can go.",
     why: "The cage must end up as one of those ways, so anything none of them uses is impossible.",
-    spot: "Start with telling cages. Small and large sums in two cells: 3+ is 1+2, 11+ on a 6×6 is 5+6. Differences near n: 5− on a 6×6 is 1 and 6. Products with few factors: 120× in three cells is 4×5×6; a prime like 5 in a product means a 5 in the cage. 2÷ holds a digit and its double. Break products into primes to see which digits fit (the notes are for that).",
+    spot: "Start with telling cages. Small and large sums in two cells: 3+ is 1+2, 11+ on a 6×6 is 5+6. Differences near n: 5− on a 6×6 is 1 and 6. Products with few factors: 120× in three cells is 4×5×6; a prime like 5 in a product means a 5 in the cage. 2/ holds a digit and its double. Break products into primes to see which digits fit (the notes are for that).",
   },
   {
     name: "Naked Pair",

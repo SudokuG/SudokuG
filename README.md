@@ -458,8 +458,9 @@ pad, Undo, Redo, Erase, Candidates, Hint, Check and Reveal.
 - **Notes** (Calcudoku): a note per cage for working out products and combinations, never
   filled in for you. On a computer they are listed beside the board: the selected cage
   always has a field, notes with text stay listed, empty ones hide again. On a phone, a bar
-  under the board shows the selected cage's note. The cage's cells are shaded while you
-  type. Notes are saved with the game (`LiteGame.notes`).
+  under the board shows the selected cage's note. Each field starts with its cage's label
+  ("12×"), inside the field and not part of the text, so the lines below it use the
+  full width. The cage's cells are shaded while you type. Notes are saved with the game (`LiteGame.notes`).
 
 Each type is a `LiteGame` in `src/games/<type>/game.ts` (board layout, extra marks such as
 clue or sign states, print drawing, its solver, techniques) with its logic in `engine.ts`
@@ -520,7 +521,7 @@ puzzles stay minimal. About 10 ms to 1 s; codes look like `F6-…-…-…`.
 
 **Calcudoku** (theme: overcomplicated engineering terms; also known as KenKen, a trademark).
 Every row and column holds 1 to n once; thick lines make cages whose digits add (+),
-multiply (×), or in two cells differ (−) or divide (÷) to the target; one-cell cages are
+multiply (×), or in two cells differ (−) or divide (/) to the target; one-cell cages are
 given. 5×5, 6×6 or 7×7. Steps: Single, Hidden Single, Cage Options (every way to fill a cage
 with the digits still possible; up to 3 ways is easy), Naked and Hidden Pair, Must-Have Digit
 (a digit every way of a cage uses, always in one line, leaves the rest of that line), Naked

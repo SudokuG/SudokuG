@@ -213,6 +213,12 @@ export function renderPart<P extends LitePuzzle>(ctx: LiteCtx<P>) {
         const id = `${g.id}-note-${k}`;
         x.innerHTML = `<label class="note-name" for="${id}"></label><textarea id="${id}" rows="1" spellcheck="false" placeholder="${t("Notes for this cage…")}"></textarea>`;
         const ta = x.querySelector("textarea")!;
+        // The label sits inside the field: indent the first line past it (measured again when it becomes visible or changes).
+        const name = x.querySelector<HTMLElement>(".note-name")!;
+        new ResizeObserver(() => {
+          if (name.offsetWidth) ta.style.textIndent = `${name.offsetWidth + 6}px`;
+          grow();
+        }).observe(name);
         const grow = () => {
           ta.style.height = "auto";
           ta.style.height = `${ta.scrollHeight}px`;

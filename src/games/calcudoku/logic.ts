@@ -75,7 +75,7 @@ export function cageWays(p: CalcPuzzle, s: CalcState, c: Cage, limit = 5000): nu
 /** "1+5 or 2+4" (the different sets of digits a cage can hold). */
 function waysText(c: Cage, ways: number[][]): string {
   const sym = c.op === "=" ? "" : c.op;
-  const sets = [...new Set(ways.map((w) => [...w].sort((a, b) => (c.op === "−" || c.op === "÷" ? b - a : a - b)).join(sym)))];
+  const sets = [...new Set(ways.map((w) => [...w].sort((a, b) => (c.op === "−" || c.op === "/" ? b - a : a - b)).join(sym)))];
   return sets.length <= 4 ? listJoin(sets).replace(/ and ([^ ]+)$/, " or $1") : `${sets.length} different sets of digits`;
 }
 

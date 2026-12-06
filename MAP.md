@@ -30,7 +30,7 @@
 - Cross automatically: Star Battle auto crosses (`autoMarks` hook) | lite/editing.ts `autoDots` | cands === AUTO marks them
 - Hint card, Auto-finish, Check, Reveal | lite/editing.ts, sudoku/actions.ts | –
 - Techniques tab | lite/guide.ts, ui/guide-view.ts | –
-- Notes: per-cage notes (Calcudoku) | `LiteGame.notes`, lite/render.ts renderNotes | saved with the game
+- Notes: per-cage notes (Calcudoku); the cage label sits inside the field (absolute, first line indented past it via ResizeObserver) | `LiteGame.notes`, lite/render.ts renderNotes | saved with the game
 - Puzzle library, Dailies, Likes, Names, Print dialog | src/library.ts, src/ui/daily.ts, likes.ts, src/names.ts, print-dialog.ts | data files written by scripts
 - Colour palettes (sudoku): 3 palettes × 9 colours, 27-bit mask per cell | board.ts `paletteBit` | saved game
 
